@@ -1,0 +1,201 @@
+insider_name,category,is_anomalous,anomaly_score,flagged,rank,alert_category
+M&M Employees Welfare Fund No.3,Other,1,1.0,1,1,institutional
+Matthias Peter,Designated_Person,1,1.0,1,2,individual_anomaly
+Vijayakumar Chinnaswamy,Director,1,1.0,1,3,individual_anomaly
+Manians Family Trust,Other,1,1.0,1,4,institutional
+M & M Employees Welfare Fund No. 2,Other,1,1.0,1,5,institutional
+M & M Employees Welfare Fund No.1,Other,1,1.0,1,6,institutional
+Bajaj Holdings & Investment Limited,Promoter,1,1.0,1,7,family_cluster
+Kumud Bajaj,Promoter,1,1.0,1,8,promoter_group
+Kiran Nadar Museum of Art,Promoter,1,1.0,1,9,promoter_group
+Kumud Nimisha Family Trust,Promoter,1,1.0,1,10,institutional
+Vama Sundari Investments (Delhi) Private Limited,Promoter,1,1.0,1,11,family_cluster
+Manish Kejriwal,Director,1,1.0,1,12,cross_company
+Bajaj Life Insurance Co. Ltd.,Promoter,1,1.0,1,13,institutional
+Birla Group Holdings Private Limited,Promoter,1,1.0,1,14,institutional
+HDFC ERGO General Insurance Company Limited,Other,1,1.0,1,15,institutional
+BHARTI AIRTEL EMPLOYEES WELFARE TRUST,Other,1,1.0,1,16,institutional
+Azim premj trust,Promoter,1,1.0,1,17,institutional
+Bachhraj & Company Private Limited,Promoter,1,1.0,1,18,family_cluster
+Bajaj Allianz General Insurance Co. Ltd.,Promoter,1,1.0,1,19,institutional
+Ritesh Kumar Mangal,Designated_Person,1,1.0,1,20,individual_anomaly
+SANJAY LABROO,Promoter,1,1.0,1,21,promoter_group
+EREZ ISRAELI,KMP,1,1.0,1,22,individual_anomaly
+BFL EMPLOYEE WELFARE TRUST,Other,1,1.0,1,23,institutional
+Bajaj Allianz Life Insurance Co. Ltd.,Promoter,1,1.0,1,24,institutional
+Maharashtra Scooters Limited,Promoter,1,1.0,1,25,family_cluster
+Zash Traders,Promoter,1,1.0,1,26,promoter_group
+Arvind Kapil,Other,1,1.0,1,27,individual_anomaly
+Bajaj Finserv Limited,Promoter,1,1.0,1,28,family_cluster
+Shiv Nadar Foundation,Promoter,1,1.0,1,29,promoter_group
+Janak Desai,Promoter,1,1.0,1,30,promoter_group
+C. Jayaram,Other,1,1.0,1,31,individual_anomaly
+PCR INVESTMENTS LIMITED,Promoter,1,1.0,1,32,institutional
+RAJEEV JAIN,Designated_Person,1,1.0,1,33,family_cluster
+Nirav Trust,Promoter,1,1.0,1,34,institutional
+Srinivasaa Honnadevipura Govindagowda,Designated_Person,1,1.0,1,35,individual_anomaly
+ANISH DILIP SHAH,Director,1,1.0,1,36,individual_anomaly
+K VISHWESHWAR REDDY,Promoter,1,1.0,1,37,family_cluster
+Neelima Bajaj Family Trust,Promoter,1,1.0,1,38,institutional
+Bajaj Finserv ESOP Trust,Other,1,1.0,1,39,institutional
+HCL Corporation Private Limited,Promoter,1,1.0,1,40,family_cluster
+HCL Technologies Stock Options Trust,Other,1,1.0,1,41,institutional
+Rajiv Shankar Shesh,Other,1,1.0,1,42,individual_anomaly
+Siddhantnayan Bajaj,Promoter,1,1.0,1,43,promoter_group
+Sanuber Grohe,Designated_Person,0,1.0,1,44,individual_anomaly
+Anjali K. Mahindra,Promoter,1,1.0,1,45,promoter_group
+INDUSIND LIMITED,Promoter,1,1.0,1,46,institutional
+SUNEETA REDDY,Promoter,1,1.0,1,47,family_cluster
+Kim Watson,Designated_Person,0,0.9999999,1,48,individual_anomaly
+Puneet Renjhen,Designated_Person,1,0.99999964,1,49,individual_anomaly
+Nimmagadda Venkata Anirudh,Designated_Person,1,0.99999917,1,50,individual_anomaly
+TITAN EMPLOYEE STOCK OPTION TRUST,Other,1,0.99999845,1,51,institutional
+Infosys Employee Benefits Trust,Other,1,0.9999975,1,52,institutional
+Anis Chenchah,Designated_Person,1,0.99999666,1,53,individual_anomaly
+Kiran Jhawar,Other,1,0.999995,1,54,individual_anomaly
+Jasmeet Singh,Designated_Person,1,0.99999154,1,55,individual_anomaly
+Anand Swaminathan,Other,1,0.99999106,1,56,individual_anomaly
+Thierry Delaporte,Designated_Person,1,0.9999908,1,57,individual_anomaly
+Vikas Pandey,Other,1,0.99999,1,58,individual_anomaly
+Kousalya Kalyanaraman,Immediate_Relative,1,0.9999889,1,59,promoter_group
+ARVIND KAPIL,Other,1,0.9999887,1,60,individual_anomaly
+Goutam Rungta,Other,1,0.9999883,1,61,family_cluster
+Raghavan V Kidambi,Other,1,0.99998546,1,62,individual_anomaly
+Srivatchan.Rajaraman,Other,1,0.9999852,1,63,individual_anomaly
+Nirvaan Family Trust,Promoter,1,0.99998116,1,64,institutional
+Ruchir,Immediate_Relative,1,0.9999633,1,65,promoter_group
+S Krishna Sree,Immediate_Relative,1,0.9999633,1,66,promoter_group
+Advaitesha Birla,Promoter,1,0.9999608,1,67,promoter_group
+DIVI MADHUSUDANA RAO,Promoter,1,0.9999558,1,68,promoter_group
+Ravishankar Sethuraman,Other,1,0.99995255,1,69,individual_anomaly
+Ratna Krishnakumar,Immediate_Relative,1,0.99995077,1,70,family_cluster
+Upendra Kohli,Other,1,0.99994266,1,71,individual_anomaly
+Mahindra & Mahindra Employees' Stock Option Trust,Other,1,0.9999318,1,72,institutional
+PANKAJ TAGRA,Other,1,0.9999112,1,73,individual_anomaly
+Shobha Agarwal,Immediate_Relative,1,0.9998934,1,74,promoter_group
+Shriram Iyer,Other,1,0.9998435,1,75,individual_anomaly
+JSW Steel Employees Welfare Trust ?  OPJ ESOP Plan 2021 A/c,Other,1,0.9998286,1,76,institutional
+Sandeep Jhawar,Other,1,0.9997794,1,77,individual_anomaly
+CHAKRAPANI VENKATACHARI,Other,1,0.9997559,1,78,individual_anomaly
+Rajeev Nanda,Other,1,0.9997538,1,79,family_cluster
+Susanta Baishya,Other,1,0.99965405,1,80,individual_anomaly
+Rajesh Jejurikar,Director,1,0.9996209,1,81,individual_anomaly
+CHANDRARAJ RAMACHANDRAN,Other,1,0.9995802,1,82,individual_anomaly
+Naveen Raju,Designated_Person,1,0.9994099,1,83,individual_anomaly
+Jayachandran Nair,Other,1,0.9994085,1,84,individual_anomaly
+Raja Madhusudan Shah,Other,1,0.9993766,1,85,individual_anomaly
+Mohit Kapoor,Designated_Person,1,0.9993512,1,86,individual_anomaly
+Vinay Firake,Designated_Person,1,0.99930847,1,87,individual_anomaly
+Siki Giunta,Other,1,0.9992466,1,88,individual_anomaly
+JSW Steel Employees Welfare Trust ?  ESOP Plan 2016 A/c,Other,1,0.9991598,1,89,institutional
+Sunil D'Souza,Director,1,0.999102,1,90,individual_anomaly
+ANIL GANJOO,Other,1,0.9989793,1,91,individual_anomaly
+Sourav S. Banerjee,Other,1,0.9989679,1,92,individual_anomaly
+Thomas Mueller,Designated_Person,0,0.99895835,1,93,individual_anomaly
+PRATEEK AGGARWAL,Other,1,0.99893385,1,94,individual_anomaly
+Ajit S Moodliar,Other,1,0.9988972,1,95,individual_anomaly
+Amarjyoti Barua,KMP,1,0.99873406,1,96,individual_anomaly
+Siba Prasad Satapathy,Other,1,0.99837446,1,97,individual_anomaly
+Vijay Nakra,Designated_Person,1,0.9982823,1,98,individual_anomaly
+VIVEK KUMAR JASSAL,Other,1,0.9982343,1,99,individual_anomaly
+VENKATARAMAN SRINIVAS,Designated_Person,1,0.9981415,1,100,individual_anomaly
+Subha Tatavarti,Designated_Person,1,0.9979553,1,101,individual_anomaly
+Michael George Horton,Other,1,0.9978351,1,102,individual_anomaly
+Anil Ganjoo,Other,1,0.9976546,1,103,individual_anomaly
+Harekrishna Rajagopalachar Sadarahalli,Other,1,0.99763465,1,104,individual_anomaly
+Amey  Karandikar,Immediate_Relative,0,0.997603,1,105,promoter_group
+Norbert Josef Spinner,Designated_Person,1,0.99730885,1,106,individual_anomaly
+Vipin Verma,Other,1,0.9971771,1,107,individual_anomaly
+Girish Gadgil,Designated_Person,0,0.99703705,1,108,individual_anomaly
+Shagun Rungta,Immediate_Relative,1,0.99610573,1,109,family_cluster
+Mridul Rungta,Immediate_Relative,1,0.99610573,1,110,family_cluster
+Richard Jefts,Other,1,0.9959557,1,111,individual_anomaly
+Anant Raghavendra Adya,Other,1,0.9956508,1,112,individual_anomaly
+Ashiq Hassanali,Designated_Person,1,0.99440646,1,113,individual_anomaly
+Rahul Singh,Other,1,0.9942895,1,114,individual_anomaly
+Sheetal Bajaj,Promoter,1,0.9942365,1,115,promoter_group
+Y. KAMALAKAR,Designated_Person,1,0.9931612,1,116,individual_anomaly
+Inderpreet Sawhney,Other,1,0.9930519,1,117,individual_anomaly
+Narayan Surajnarayan,Designated_Person,1,0.99294984,1,118,individual_anomaly
+Madhavan Raghavendran,Designated_Person,0,0.99256307,1,119,individual_anomaly
+Ritesh Talapatra,Designated_Person,1,0.9919518,1,120,individual_anomaly
+Augustine Quadros,Other,1,0.991703,1,121,individual_anomaly
+Venkattu Srinivasan,Other,1,0.99160635,1,122,individual_anomaly
+Suzanne Dann,Designated_Person,1,0.99152875,1,123,individual_anomaly
+Malay Joshi,Designated_Person,1,0.99132866,1,124,individual_anomaly
+Richard Joseph Jefts,Other,1,0.99129605,1,125,individual_anomaly
+Abhinesh Jain,Designated_Person,0,0.9912565,1,126,individual_anomaly
+C Swaminathan,Other,0,0.9908146,1,127,individual_anomaly
+Rajnesh Avtar,Other,1,0.9906624,1,128,individual_anomaly
+Tarakarama Pavana,Designated_Person,0,0.99035335,1,129,individual_anomaly
+Shankar Venugopal,Designated_Person,1,0.99019754,1,130,individual_anomaly
+Deepak Parameswaran,Designated_Person,1,0.99014246,1,131,individual_anomaly
+Susan Kenniston,Designated_Person,0,0.98999465,1,132,individual_anomaly
+Lester Lam,Other,1,0.9898891,1,133,individual_anomaly
+Jason Eichenholz,Designated_Person,0,0.98962057,1,134,individual_anomaly
+Balasubramanian Kalyan Kumar,Other,1,0.9893022,1,135,individual_anomaly
+Sangeeta Rajendra Darak,Immediate_Relative,1,0.98878795,1,136,promoter_group
+Santosh Haldankar,Other,0,0.98866755,1,137,individual_anomaly
+Sonal Ramrakhiani,Designated_Person,1,0.9885197,1,138,individual_anomaly
+Anil Raibagi Madhav,Designated_Person,1,0.9884449,1,139,individual_anomaly
+Sanjiv Anand,Designated_Person,0,0.9884043,1,140,individual_anomaly
+Amit Choudhary,Other,1,0.9876059,1,141,family_cluster
+Mohamad Hamzeh,Designated_Person,1,0.9872716,1,142,individual_anomaly
+Sadagopan S,Other,0,0.98708445,1,143,individual_anomaly
+Pierre Bruno,Designated_Person,1,0.9870455,1,144,individual_anomaly
+Lester Wai Lam,Other,1,0.98696345,1,145,individual_anomaly
+Richard Magner,Other,0,0.9869539,1,146,individual_anomaly
+Pooja Kalani,Immediate_Relative,0,0.986285,1,147,promoter_group
+Venkateshwaran Ananthakrishnan,Other,1,0.98581773,1,148,individual_anomaly
+Dipak Gupta,Other,1,0.98576236,1,149,individual_anomaly
+Rajinder Babbar,Other,1,0.9856318,1,150,individual_anomaly
+Ashish Kumar Gupta,Other,1,0.98541695,1,151,individual_anomaly
+Chris Smith,Designated_Person,1,0.9848583,1,152,individual_anomaly
+Jo Debecker,Designated_Person,1,0.98468614,1,153,individual_anomaly
+VISHAL BANDLISH,Designated_Person,1,0.984602,1,154,individual_anomaly
+Rumi Family Private Trust,Other,1,0.98408645,1,155,institutional
+Anjum Swaroop,Other,1,0.9840141,1,156,individual_anomaly
+Ritesh Tyagi,Designated_Person,1,0.98376423,1,157,individual_anomaly
+Anees Ali Khan,Designated_Person,0,0.9835671,1,158,individual_anomaly
+Nikos Anerousis,Designated_Person,1,0.98354363,1,159,individual_anomaly
+Sreeram Pamidighantam,Designated_Person,1,0.9831838,1,160,individual_anomaly
+Sriram Narasimhan,Other,1,0.9831229,1,161,individual_anomaly
+Narayan Shankar,KMP,1,0.98307437,1,162,individual_anomaly
+Venu Pemmaraju,Other,1,0.98305607,1,163,individual_anomaly
+Nidhi Arora,Designated_Person,0,0.9829374,1,164,individual_anomaly
+Kashmira Sureshchandra Patel,Designated_Person,0,0.98278886,1,165,individual_anomaly
+Sri Sai Raghava Saran Yellapantula,Designated_Person,1,0.98277736,1,166,individual_anomaly
+Graziella Neuveglise,Designated_Person,1,0.9827444,1,167,individual_anomaly
+Gautam Malik,Designated_Person,1,0.98273313,1,168,individual_anomaly
+Ann Kathrin Sauthoff Bloch,Designated_Person,1,0.9825147,1,169,individual_anomaly
+Vinayak Krishan,Designated_Person,0,0.98235184,1,170,individual_anomaly
+Caroline Monfrais,Designated_Person,1,0.98232126,1,171,individual_anomaly
+Rajath Narayan,Designated_Person,0,0.9821685,1,172,individual_anomaly
+Srikant Godavarti,Designated_Person,1,0.9820685,1,173,individual_anomaly
+Ramachandran Padmanabhan,Designated_Person,0,0.9819697,1,174,individual_anomaly
+Uli Braun,Designated_Person,1,0.9819551,1,175,individual_anomaly
+Sarat Chand,Designated_Person,1,0.9816172,1,176,individual_anomaly
+Dhruv Anand,Designated_Person,1,0.981461,1,177,individual_anomaly
+Umesh Tejwani,Designated_Person,1,0.9812127,1,178,individual_anomaly
+Brian Corona,Other,1,0.9810812,1,179,individual_anomaly
+Laura Langdon,Designated_Person,0,0.9810688,1,180,individual_anomaly
+Badri Srinivasan,Designated_Person,1,0.98106855,1,181,individual_anomaly
+Kairas Vakharia,Designated_Person,0,0.9810451,1,182,individual_anomaly
+Francois Nasser,Other,1,0.98086286,1,183,individual_anomaly
+Nouha En-nabty,Designated_Person,0,0.9808328,1,184,individual_anomaly
+Michael Seiger,Designated_Person,0,0.9806362,1,185,individual_anomaly
+Debrup Ghosh,Designated_Person,0,0.9806174,1,186,individual_anomaly
+Sorabh Singhal,Designated_Person,0,0.9806143,1,187,individual_anomaly
+Satyaki Banerjee,Designated_Person,0,0.98061407,1,188,individual_anomaly
+Deepak Parija,Designated_Person,1,0.9805813,1,189,individual_anomaly
+Atul Kapur,Designated_Person,0,0.98040545,1,190,individual_anomaly
+Carlos Venda,Designated_Person,0,0.9803516,1,191,individual_anomaly
+James Arnett,Designated_Person,1,0.98033273,1,192,individual_anomaly
+Wagner Jesus,Designated_Person,0,0.9802644,1,193,individual_anomaly
+Anudeep Kambhampati,Designated_Person,0,0.980231,1,194,individual_anomaly
+Benjamin Simon,Designated_Person,1,0.9801639,1,195,individual_anomaly
+Hemant Sikka,Designated_Person,0,0.9801406,1,196,individual_anomaly
+John Van geel,Other,0,0.9801311,1,197,individual_anomaly
+Karan Singh,Designated_Person,1,0.98006135,1,198,individual_anomaly
+Warren Zambelli,Designated_Person,1,0.9800562,1,199,individual_anomaly
+Kiran M R,Designated_Person,0,0.9798956,1,200,individual_anomaly

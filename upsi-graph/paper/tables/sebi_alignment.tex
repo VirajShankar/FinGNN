@@ -1,0 +1,30 @@
+\begin{table}[!t]
+\centering
+\caption{GNN Anomaly Scores for SEBI-Enforced Insiders.
+  ``Score'' is the model's fraud probability; ``Rank'' is out of
+  5751 scored insiders;
+  $\checkmark$ indicates GNN flagged at optimal threshold.}
+\label{tab:sebi_alignment}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{llcllcc}
+\toprule
+\textbf{Insider Name} & \textbf{Company} & \textbf{Year} &
+\textbf{Violation} & \textbf{Score} & \textbf{Rank} & \textbf{Flagged} \\
+\midrule
+    N Chandrasekaran & Tata Consultancy Services & 2023 & trading window violation & 0.001 & 995 & -- \\
+    Pranshu Bhutra & Infosys & 2019 & trading on UPSI & 0.001 & 1350 & -- \\
+    Vijay Shekhar Sharma & One 97 Communications (Paytm & 2024 & non disclosure & 0.001 & 1977 & -- \\
+    Sanjeev Bikhchandani & Info Edge (India) & 2023 & non disclosure & 0.001 & 2941 & -- \\
+    Radhika Roy & NDTV & 2017 & trading on UPSI & 0.001 & 3976 & -- \\
+    Mukesh Ambani & Reliance Industries & 2021 & non disclosure & 0.001 & 4528 & -- \\
+    Pradip Kumar Das & Indian Renewable Energy Deve & 2024 & trading on UPSI & 0.001 & 4828 & -- \\
+    Gautam Adani & Adani Enterprises & 2024 & trading on UPSI & 0.001 & 4891 & -- \\
+    Rakesh Jhunjhunwala & Aptech & 2018 & trading on UPSI & 0.001 & 4952 & -- \\
+\bottomrule
+\end{tabular}}
+\begin{tablenotes}
+  \small
+  \item Not matched (similarity $<$ 0.72): B. Ramalinga Raju (Satyam Computer Serv), Prannoy Roy (NDTV), Asel Gezahegne (Wipro), Cynthia Dmello (Wipro), Hindustan Unilever Ltd (Hindustan Unilever), Deepinder Goyal (Zomato), Radhakishan Damani (Avenue Supermarts (D), Kiran Mazumdar Shaw (Biocon)
+  \item Summary: 9/17 matched; 0 flagged; mean rank 3382.0
+\end{tablenotes}
+\end{table}

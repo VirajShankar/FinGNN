@@ -1,0 +1,685 @@
+{
+  "title": "Cross-Company Insider Network \u2014 Manish Kejriwal",
+  "category": "cross_company",
+  "insiders": [
+    "Manish Kejriwal",
+    "Kumud Bajaj"
+  ],
+  "companies": [
+    "Bajaj Holdings & Investment Limited",
+    "Bajaj Finserv Limited",
+    "Mukand Limited",
+    "Bajaj Electricals Limited",
+    "Indef Manufacturing Limited",
+    "Bajaj Finance Limited"
+  ],
+  "trades": [
+    {
+      "insider": "Manish Kejriwal",
+      "company": "Bajaj Holdings & Investment Limited",
+      "symbol": "BAJAJHLDNG",
+      "type": "BUY",
+      "quantity": 1000.0,
+      "value": 11297850.0,
+      "date": "2025-01-22"
+    },
+    {
+      "insider": "Manish Kejriwal",
+      "company": "Bajaj Finserv Limited",
+      "symbol": "BAJAJFINSV",
+      "type": "BUY",
+      "quantity": 6739380.0,
+      "value": 11749772061.0,
+      "date": "2025-01-22"
+    },
+    {
+      "insider": "Manish Kejriwal",
+      "company": "Mukand Limited",
+      "symbol": "MUKANDLTD",
+      "type": "BUY",
+      "quantity": 288137.0,
+      "value": 34806950.0,
+      "date": "2025-01-22"
+    },
+    {
+      "insider": "Kumud Bajaj",
+      "company": "Bajaj Holdings & Investment Limited",
+      "symbol": "BAJAJHLDNG",
+      "type": "BUY",
+      "quantity": 1000.0,
+      "value": NaN,
+      "date": "2025-06-13"
+    },
+    {
+      "insider": "Kumud Bajaj",
+      "company": "Bajaj Electricals Limited",
+      "symbol": "BAJAJELEC",
+      "type": "BUY",
+      "quantity": 200000.0,
+      "value": 131280000.0,
+      "date": "2025-06-13"
+    },
+    {
+      "insider": "Kumud Bajaj",
+      "company": "Bajaj Finserv Limited",
+      "symbol": "BAJAJFINSV",
+      "type": "BUY",
+      "quantity": 500000.0,
+      "value": 1005450000.0,
+      "date": "2025-06-13"
+    },
+    {
+      "insider": "Kumud Bajaj",
+      "company": "Indef Manufacturing Limited",
+      "symbol": "BAJAJINDEF",
+      "type": "BUY",
+      "quantity": 1000.0,
+      "value": 448250.0,
+      "date": "2025-06-13"
+    },
+    {
+      "insider": "Kumud Bajaj",
+      "company": "Bajaj Finance Limited",
+      "symbol": "BAJFINANCE",
+      "type": "BUY",
+      "quantity": 2000.0,
+      "value": 18668300.0,
+      "date": "2025-06-13"
+    }
+  ],
+  "prices": {
+    "BAJAJHLDNG": [],
+    "BAJAJFINSV": [
+      {
+        "Date": "2025-01-08",
+        "Close": 1696.173583984375
+      },
+      {
+        "Date": "2025-01-09",
+        "Close": 1689.4769287109375
+      },
+      {
+        "Date": "2025-01-10",
+        "Close": 1700.4215087890625
+      },
+      {
+        "Date": "2025-01-13",
+        "Close": 1673.334716796875
+      },
+      {
+        "Date": "2025-01-14",
+        "Close": 1712.66552734375
+      },
+      {
+        "Date": "2025-01-15",
+        "Close": 1670.8359375
+      },
+      {
+        "Date": "2025-01-16",
+        "Close": 1696.5234375
+      },
+      {
+        "Date": "2025-01-17",
+        "Close": 1679.83154296875
+      },
+      {
+        "Date": "2025-01-20",
+        "Close": 1734.35498046875
+      },
+      {
+        "Date": "2025-01-21",
+        "Close": 1716.163818359375
+      },
+      {
+        "Date": "2025-01-22",
+        "Close": 1742.451171875
+      },
+      {
+        "Date": "2025-01-23",
+        "Close": 1745.2996826171875
+      },
+      {
+        "Date": "2025-01-24",
+        "Close": 1727.858154296875
+      },
+      {
+        "Date": "2025-01-27",
+        "Close": 1710.7664794921875
+      },
+      {
+        "Date": "2025-01-28",
+        "Close": 1768.0885009765625
+      },
+      {
+        "Date": "2025-01-29",
+        "Close": 1789.5281982421875
+      },
+      {
+        "Date": "2025-01-30",
+        "Close": 1744.35009765625
+      },
+      {
+        "Date": "2025-01-31",
+        "Close": 1735.2545166015625
+      },
+      {
+        "Date": "2025-02-01",
+        "Close": 1753.1458740234375
+      },
+      {
+        "Date": "2025-02-03",
+        "Close": 1793.9759521484375
+      },
+      {
+        "Date": "2025-02-04",
+        "Close": 1812.366943359375
+      },
+      {
+        "Date": "2025-02-05",
+        "Close": 1795.875
+      },
+      {
+        "Date": "2025-02-06",
+        "Close": 1787.1292724609375
+      },
+      {
+        "Date": "2025-02-07",
+        "Close": 1797.4742431640625
+      },
+      {
+        "Date": "2025-02-10",
+        "Close": 1791.5272216796875
+      },
+      {
+        "Date": "2025-02-11",
+        "Close": 1744.000244140625
+      },
+      {
+        "Date": "2025-02-12",
+        "Close": 1787.828857421875
+      },
+      {
+        "Date": "2025-02-13",
+        "Close": 1848.3494873046875
+      },
+      {
+        "Date": "2025-02-14",
+        "Close": 1840.4034423828125
+      },
+      {
+        "Date": "2025-02-17",
+        "Close": 1893.92724609375
+      },
+      {
+        "Date": "2025-02-18",
+        "Close": 1892.77783203125
+      },
+      {
+        "Date": "2025-02-19",
+        "Close": 1874.436767578125
+      },
+      {
+        "Date": "2025-02-20",
+        "Close": 1880.3338623046875
+      },
+      {
+        "Date": "2025-02-21",
+        "Close": 1878.434814453125
+      },
+      {
+        "Date": "2025-02-24",
+        "Close": 1856.8953857421875
+      },
+      {
+        "Date": "2025-02-25",
+        "Close": 1874.1868896484373
+      },
+      {
+        "Date": "2025-02-27",
+        "Close": 1924.6123046875
+      },
+      {
+        "Date": "2025-02-28",
+        "Close": 1871.3883056640625
+      },
+      {
+        "Date": "2025-03-03",
+        "Close": 1837.65478515625
+      },
+      {
+        "Date": "2025-03-04",
+        "Close": 1789.42822265625
+      },
+      {
+        "Date": "2025-03-05",
+        "Close": 1800.922607421875
+      },
+      {
+        "Date": "2025-03-06",
+        "Close": 1844.55126953125
+      },
+      {
+        "Date": "2025-03-07",
+        "Close": 1844.4014892578125
+      },
+      {
+        "Date": "2025-03-10",
+        "Close": 1839.4537353515625
+      },
+      {
+        "Date": "2025-03-11",
+        "Close": 1804.5208740234373
+      },
+      {
+        "Date": "2025-03-12",
+        "Close": 1818.56396484375
+      },
+      {
+        "Date": "2025-03-13",
+        "Close": 1806.56982421875
+      },
+      {
+        "Date": "2025-03-17",
+        "Close": 1870.6885986328125
+      },
+      {
+        "Date": "2025-03-18",
+        "Close": 1870.6885986328125
+      },
+      {
+        "Date": "2025-03-19",
+        "Close": 1841.3529052734373
+      },
+      {
+        "Date": "2025-03-20",
+        "Close": 1850.9481201171875
+      },
+      {
+        "Date": "2025-03-21",
+        "Close": 1846.3504638671875
+      },
+      {
+        "Date": "2025-03-24",
+        "Close": 1893.2276611328125
+      },
+      {
+        "Date": "2025-03-25",
+        "Close": 1944.1029052734373
+      },
+      {
+        "Date": "2025-03-26",
+        "Close": 1942.45361328125
+      },
+      {
+        "Date": "2025-03-27",
+        "Close": 2004.7733154296875
+      },
+      {
+        "Date": "2025-03-28",
+        "Close": 2006.3724365234373
+      },
+      {
+        "Date": "2025-04-01",
+        "Close": 1936.1566162109373
+      },
+      {
+        "Date": "2025-04-02",
+        "Close": 1930.0096435546875
+      },
+      {
+        "Date": "2025-04-03",
+        "Close": 1919.5147705078125
+      },
+      {
+        "Date": "2025-04-04",
+        "Close": 1911.3687744140625
+      },
+      {
+        "Date": "2025-04-07",
+        "Close": 1851.747802734375
+      },
+      {
+        "Date": "2025-04-08",
+        "Close": 1902.273193359375
+      },
+      {
+        "Date": "2025-04-09",
+        "Close": 1894.77685546875
+      },
+      {
+        "Date": "2025-04-11",
+        "Close": 1945.352294921875
+      },
+      {
+        "Date": "2025-04-15",
+        "Close": 1967.0416259765625
+      },
+      {
+        "Date": "2025-04-16",
+        "Close": 1968.240966796875
+      },
+      {
+        "Date": "2025-04-17",
+        "Close": 2034.3089599609373
+      },
+      {
+        "Date": "2025-04-21",
+        "Close": 2102.4755859375
+      },
+      {
+        "Date": "2025-04-22",
+        "Close": 2075.988525390625
+      },
+      {
+        "Date": "2025-04-23",
+        "Close": 2099.777099609375
+      },
+      {
+        "Date": "2025-04-24",
+        "Close": 2103.974853515625
+      },
+      {
+        "Date": "2025-04-25",
+        "Close": 2044.50390625
+      },
+      {
+        "Date": "2025-04-28",
+        "Close": 2048.701904296875
+      },
+      {
+        "Date": "2025-04-29",
+        "Close": 2065.893310546875
+      },
+      {
+        "Date": "2025-04-30",
+        "Close": 1950.649658203125
+      },
+      {
+        "Date": "2025-05-02",
+        "Close": 1965.7421875
+      },
+      {
+        "Date": "2025-05-05",
+        "Close": 2025.2132568359373
+      },
+      {
+        "Date": "2025-05-06",
+        "Close": 2034.8087158203125
+      },
+      {
+        "Date": "2025-05-07",
+        "Close": 2029.3114013671875
+      },
+      {
+        "Date": "2025-05-08",
+        "Close": 2005.023193359375
+      },
+      {
+        "Date": "2025-05-09",
+        "Close": 1969.0406494140625
+      },
+      {
+        "Date": "2025-05-12",
+        "Close": 2049.4013671875
+      },
+      {
+        "Date": "2025-05-13",
+        "Close": 2017.2171630859373
+      },
+      {
+        "Date": "2025-05-14",
+        "Close": 2019.4161376953125
+      },
+      {
+        "Date": "2025-05-15",
+        "Close": 2040.9056396484373
+      },
+      {
+        "Date": "2025-05-16",
+        "Close": 2032.609619140625
+      },
+      {
+        "Date": "2025-05-19",
+        "Close": 2037.3074951171875
+      },
+      {
+        "Date": "2025-05-20",
+        "Close": 2004.12353515625
+      },
+      {
+        "Date": "2025-05-21",
+        "Close": 2036.3079833984373
+      },
+      {
+        "Date": "2025-05-22",
+        "Close": 2000.0255126953125
+      },
+      {
+        "Date": "2025-05-23",
+        "Close": 2035.50830078125
+      },
+      {
+        "Date": "2025-05-26",
+        "Close": 2051.6005859375
+      },
+      {
+        "Date": "2025-05-27",
+        "Close": 2028.9114990234373
+      },
+      {
+        "Date": "2025-05-28",
+        "Close": 2021.4151611328125
+      },
+      {
+        "Date": "2025-05-29",
+        "Close": 2009.9207763671875
+      },
+      {
+        "Date": "2025-05-30",
+        "Close": 2016.4176025390625
+      },
+      {
+        "Date": "2025-06-02",
+        "Close": 2028.011962890625
+      },
+      {
+        "Date": "2025-06-03",
+        "Close": 1990.9300537109373
+      },
+      {
+        "Date": "2025-06-04",
+        "Close": 1955.1474609375
+      },
+      {
+        "Date": "2025-06-05",
+        "Close": 1943.0533447265625
+      },
+      {
+        "Date": "2025-06-06",
+        "Close": 1989.0308837890625
+      },
+      {
+        "Date": "2025-06-09",
+        "Close": 2016.4176025390625
+      },
+      {
+        "Date": "2025-06-10",
+        "Close": 1997.126953125
+      },
+      {
+        "Date": "2025-06-11",
+        "Close": 2011.9197998046875
+      },
+      {
+        "Date": "2025-06-12",
+        "Close": 2027.8121337890625
+      },
+      {
+        "Date": "2025-06-13",
+        "Close": 2010.020751953125
+      },
+      {
+        "Date": "2025-06-16",
+        "Close": 2027.2122802734373
+      },
+      {
+        "Date": "2025-06-17",
+        "Close": 2002.324462890625
+      },
+      {
+        "Date": "2025-06-18",
+        "Close": 1980.4351806640625
+      },
+      {
+        "Date": "2025-06-19",
+        "Close": 1966.641845703125
+      },
+      {
+        "Date": "2025-06-20",
+        "Close": 1985.2327880859373
+      },
+      {
+        "Date": "2025-06-23",
+        "Close": 1996.627197265625
+      },
+      {
+        "Date": "2025-06-24",
+        "Close": 2008.2215576171875
+      },
+      {
+        "Date": "2025-06-25",
+        "Close": 2010.8203125
+      },
+      {
+        "Date": "2025-06-26",
+        "Close": 2052.60009765625
+      },
+      {
+        "Date": "2025-06-27",
+        "Close": 2044.0
+      },
+      {
+        "Date": "2025-06-30",
+        "Close": 2056.0
+      },
+      {
+        "Date": "2025-07-01",
+        "Close": 2053.800048828125
+      },
+      {
+        "Date": "2025-07-02",
+        "Close": 2007.9000244140625
+      },
+      {
+        "Date": "2025-07-03",
+        "Close": 1980.699951171875
+      },
+      {
+        "Date": "2025-07-04",
+        "Close": 1994.4000244140625
+      },
+      {
+        "Date": "2025-07-07",
+        "Close": 2006.4000244140625
+      },
+      {
+        "Date": "2025-07-08",
+        "Close": 2018.300048828125
+      },
+      {
+        "Date": "2025-07-09",
+        "Close": 2026.4000244140625
+      },
+      {
+        "Date": "2025-07-10",
+        "Close": 2039.4000244140625
+      },
+      {
+        "Date": "2025-07-11",
+        "Close": 2017.199951171875
+      }
+    ],
+    "MUKANDLTD": []
+  },
+  "subgraph": {
+    "nodes": [
+      {
+        "id": "Manish Kejriwal",
+        "type": "insider",
+        "score": 1.0
+      },
+      {
+        "id": "Kumud Bajaj",
+        "type": "insider",
+        "score": 1.0
+      },
+      {
+        "id": "Bajaj Holdings & Investment Limited",
+        "type": "company"
+      },
+      {
+        "id": "Bajaj Finserv Limited",
+        "type": "company"
+      },
+      {
+        "id": "Mukand Limited",
+        "type": "company"
+      },
+      {
+        "id": "Bajaj Electricals Limited",
+        "type": "company"
+      },
+      {
+        "id": "Indef Manufacturing Limited",
+        "type": "company"
+      },
+      {
+        "id": "Bajaj Finance Limited",
+        "type": "company"
+      }
+    ],
+    "edges": [
+      {
+        "src": "Manish Kejriwal",
+        "dst": "Bajaj Holdings & Investment Limited",
+        "rel": "affiliated_with"
+      },
+      {
+        "src": "Manish Kejriwal",
+        "dst": "Bajaj Finserv Limited",
+        "rel": "affiliated_with"
+      },
+      {
+        "src": "Manish Kejriwal",
+        "dst": "Mukand Limited",
+        "rel": "affiliated_with"
+      },
+      {
+        "src": "Kumud Bajaj",
+        "dst": "Bajaj Holdings & Investment Limited",
+        "rel": "affiliated_with"
+      },
+      {
+        "src": "Kumud Bajaj",
+        "dst": "Bajaj Electricals Limited",
+        "rel": "affiliated_with"
+      },
+      {
+        "src": "Kumud Bajaj",
+        "dst": "Bajaj Finserv Limited",
+        "rel": "affiliated_with"
+      },
+      {
+        "src": "Kumud Bajaj",
+        "dst": "Indef Manufacturing Limited",
+        "rel": "affiliated_with"
+      },
+      {
+        "src": "Kumud Bajaj",
+        "dst": "Bajaj Finance Limited",
+        "rel": "affiliated_with"
+      }
+    ]
+  },
+  "narrative": "Category: cross_company\nInsiders: Manish Kejriwal, Kumud Bajaj\nCompanies: Bajaj Holdings & Investment Limited, Bajaj Finserv Limited, Mukand Limited, Bajaj Electricals Limited, Indef Manufacturing Limited\nTotal trade records: 8\nSymbols involved: BAJAJHLDNG, BAJAJFINSV, MUKANDLTD, BAJAJELEC, BAJAJINDEF\nAnomaly scores: Manish Kejriwal=1.000, Kumud Bajaj=1.000"
+}

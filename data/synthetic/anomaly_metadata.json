@@ -1,0 +1,121 @@
+{
+  "description": "Planted anomaly clusters in the synthetic UPSI-Graph dataset",
+  "num_anomalous_insiders": 20,
+  "num_normal_insiders": 280,
+  "clusters": [
+    {
+      "cluster_id": 1,
+      "pattern": "family_ring",
+      "description": "4 family-connected insiders coordinate buys on the same stock",
+      "insiders": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "stocks": [
+        7
+      ],
+      "weeks": [
+        45,
+        46,
+        47
+      ],
+      "volume_multiplier": 3.98
+    },
+    {
+      "cluster_id": 2,
+      "pattern": "tippee_chain",
+      "description": "Insider (affiliated with company) tips chain A\u2192B\u2192C who all buy the company stock",
+      "insiders": [
+        4,
+        5,
+        6
+      ],
+      "stocks": [
+        12
+      ],
+      "weeks": [
+        30
+      ],
+      "volume_multiplier": 4.0,
+      "tipper_company": 12
+    },
+    {
+      "cluster_id": 3,
+      "pattern": "cross_company_coordination",
+      "description": "3 insiders at same company coordinate trades on 2 different stocks",
+      "insiders": [
+        7,
+        8,
+        9
+      ],
+      "stocks": [
+        5,
+        18
+      ],
+      "weeks": [
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "pattern": "volume_spike",
+      "description": "3 connected insiders execute 10x-volume trades on the same stock",
+      "insiders": [
+        10,
+        11,
+        12
+      ],
+      "stocks": [
+        22
+      ],
+      "weeks": [
+        80
+      ],
+      "volume_multiplier": 10.0
+    },
+    {
+      "cluster_id": 5,
+      "pattern": "temporal_burst",
+      "description": "5 loosely connected insiders who rarely trade all execute trades in the same week",
+      "insiders": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "stocks": [
+        8,
+        40,
+        23,
+        18,
+        31
+      ],
+      "weeks": [
+        55
+      ]
+    },
+    {
+      "cluster_id": 6,
+      "pattern": "mirror_wash_trading",
+      "description": "2 connected insiders simultaneously buy and sell equal quantities of the same stock",
+      "insiders": [
+        18,
+        19
+      ],
+      "stocks": [
+        9
+      ],
+      "weeks": [
+        70
+      ],
+      "buy_insider": 18,
+      "sell_insider": 19,
+      "quantity": 2039
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+========================================================================
+CATEGORIZED RESULTS REPORT — Top-200 GNN-Flagged Insiders
+========================================================================
+
+── CATEGORY BREAKDOWN ───────────────────────────────────────────────
+
+  individual_anomaly      140 ( 70.0%)   mean_score=0.9909
+  institutional            26 ( 13.0%)   mean_score=0.9993
+  promoter_group           18 (  9.0%)   mean_score=0.9981
+  family_cluster           15 (  7.5%)   mean_score=0.9986
+  cross_company             1 (  0.5%)   mean_score=1.0000
+
+── TOP-20 HIGHEST-RISK INSIDERS ─────────────────────────────────────
+
+  rank=   1  score=1.0000  cat=institutional           M&M Employees Welfare Fund No.3
+  rank=   2  score=1.0000  cat=individual_anomaly      Matthias Peter
+  rank=   3  score=1.0000  cat=individual_anomaly      Vijayakumar Chinnaswamy
+  rank=   4  score=1.0000  cat=institutional           Manians Family Trust
+  rank=   5  score=1.0000  cat=institutional           M & M Employees Welfare Fund No. 2
+  rank=   6  score=1.0000  cat=institutional           M & M Employees Welfare Fund No.1
+  rank=   7  score=1.0000  cat=family_cluster          Bajaj Holdings & Investment Limited
+  rank=   8  score=1.0000  cat=promoter_group          Kumud Bajaj
+  rank=   9  score=1.0000  cat=promoter_group          Kiran Nadar Museum of Art
+  rank=  10  score=1.0000  cat=institutional           Kumud Nimisha Family Trust
+  rank=  11  score=1.0000  cat=family_cluster          Vama Sundari Investments (Delhi) Private Limited
+  rank=  12  score=1.0000  cat=cross_company           Manish Kejriwal
+  rank=  13  score=1.0000  cat=institutional           Bajaj Life Insurance Co. Ltd.
+  rank=  14  score=1.0000  cat=institutional           Birla Group Holdings Private Limited
+  rank=  15  score=1.0000  cat=institutional           HDFC ERGO General Insurance Company Limited
+  rank=  16  score=1.0000  cat=institutional           BHARTI AIRTEL EMPLOYEES WELFARE TRUST
+  rank=  17  score=1.0000  cat=institutional           Azim premj trust
+  rank=  18  score=1.0000  cat=family_cluster          Bachhraj & Company Private Limited
+  rank=  19  score=1.0000  cat=institutional           Bajaj Allianz General Insurance Co. Ltd.
+  rank=  20  score=1.0000  cat=individual_anomaly      Ritesh Kumar Mangal
+
+── CASE STUDIES ─────────────────────────────────────────────────────
+
+  Case Study 1: Family Network Trading Cluster — Bajaj Finserv ESOP Trust
+    Category  : family_cluster
+    Insiders  : Bajaj Finserv ESOP Trust, Nirvaan Family Trust, Bachhraj & Company Private Limited, Kumud Nimisha Family Trust, Manish Kejriwal
+    Companies : Bajaj Finserv Limited, Bajaj Holdings & Investment Limited, Mukand Limited
+    Trades    : 9
+    Narrative : Category: family_cluster
+Insiders: Bajaj Finserv ESOP Trust, Nirvaan Family Trust, Bachhraj & Company Private Limited, Kumud Nimisha Family Trust, Manish Kejriwal, Nirav Trust
+Companies: Bajaj Finserv Limited, Bajaj Holdings & Investment Limited, Mukand Limited, Bajaj Auto Limited
+Total trade records: 9
+Symbols involved: BAJAJFINSV, BAJAJHLDNG, MUKANDLTD, BAJAJ-AUTO
+Anomaly scores: Bajaj Finserv ESOP Trust=1.000, Nirvaan Family Trust=1.000, Bachhraj & Company Private Limited=1.000, Kumud Nimisha Family Trust=1.000, Manish Kejriwal=1.000
+
+  Case Study 2: Cross-Company Insider Network — Manish Kejriwal
+    Category  : cross_company
+    Insiders  : Manish Kejriwal, Kumud Bajaj
+    Companies : Bajaj Holdings & Investment Limited, Bajaj Finserv Limited, Mukand Limited
+    Trades    : 8
+    Narrative : Category: cross_company
+Insiders: Manish Kejriwal, Kumud Bajaj
+Companies: Bajaj Holdings & Investment Limited, Bajaj Finserv Limited, Mukand Limited, Bajaj Electricals Limited, Indef Manufacturing Limited
+Total trade records: 8
+Symbols involved: BAJAJHLDNG, BAJAJFINSV, MUKANDLTD, BAJAJELEC, BAJAJINDEF
+Anomaly scores: Manish Kejriwal=1.000, Kumud Bajaj=1.000
+
+  Case Study 3: Promoter Group Anomaly — Kumud Bajaj
+    Category  : promoter_group
+    Insiders  : Kumud Bajaj, Kiran Nadar Museum of Art, SANJAY LABROO, Zash Traders, Shiv Nadar Foundation
+    Companies : Wipro Limited, Bajaj Holdings & Investment Limited, Bajaj Electricals Limited
+    Trades    : 9
+    Narrative : Category: promoter_group
+Insiders: Kumud Bajaj, Kiran Nadar Museum of Art, SANJAY LABROO, Zash Traders, Shiv Nadar Foundation
+Companies: Wipro Limited, Bajaj Holdings & Investment Limited, Bajaj Electricals Limited, Bajaj Finserv Limited, Indef Manufacturing Limited
+Total trade records: 9
+Symbols involved: WIPRO, BAJAJHLDNG, BAJAJELEC, BAJAJFINSV, BAJAJINDEF
+Anomaly scores: Kumud Bajaj=1.000, Kiran Nadar Museum of Art=1.000, SANJAY LABROO=1.000, Zash Traders=1.000, Shiv Nadar Foundation=1.000

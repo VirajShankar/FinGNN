@@ -1,0 +1,578 @@
+{
+  "description": "Large synthetic UPSI-Graph dataset \u2014 5 reps of each of 6 anomaly patterns",
+  "num_anomalous_insiders": 100,
+  "num_normal_insiders": 1400,
+  "num_pattern_reps": 5,
+  "clusters": [
+    {
+      "cluster_id": 1,
+      "pattern": "family_ring",
+      "rep": 0,
+      "insiders": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "stocks": [
+        0
+      ],
+      "weeks": [
+        30,
+        31,
+        32
+      ],
+      "volume_multiplier": 1.5
+    },
+    {
+      "cluster_id": 2,
+      "pattern": "tippee_chain",
+      "rep": 0,
+      "insiders": [
+        20,
+        21,
+        22
+      ],
+      "stocks": [
+        1
+      ],
+      "weeks": [
+        40
+      ],
+      "volume_multiplier": 1.8,
+      "tipper_company": 1
+    },
+    {
+      "cluster_id": 3,
+      "pattern": "cross_company_coordination",
+      "rep": 0,
+      "insiders": [
+        35,
+        36,
+        37
+      ],
+      "stocks": [
+        2,
+        3
+      ],
+      "weeks": [
+        50,
+        51,
+        52
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "pattern": "volume_spike",
+      "rep": 0,
+      "insiders": [
+        50,
+        51,
+        52
+      ],
+      "stocks": [
+        4
+      ],
+      "weeks": [
+        60
+      ],
+      "volume_multiplier": 2.5
+    },
+    {
+      "cluster_id": 5,
+      "pattern": "temporal_burst",
+      "rep": 0,
+      "insiders": [
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "stocks": [
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "weeks": [
+        70
+      ]
+    },
+    {
+      "cluster_id": 6,
+      "pattern": "mirror_wash_trading",
+      "rep": 0,
+      "insiders": [
+        90,
+        91
+      ],
+      "stocks": [
+        5
+      ],
+      "weeks": [
+        80
+      ],
+      "buy_insider": 90,
+      "sell_insider": 91,
+      "quantity": 1776
+    },
+    {
+      "cluster_id": 7,
+      "pattern": "family_ring",
+      "rep": 1,
+      "insiders": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "stocks": [
+        25
+      ],
+      "weeks": [
+        50,
+        51,
+        52
+      ],
+      "volume_multiplier": 1.31
+    },
+    {
+      "cluster_id": 8,
+      "pattern": "tippee_chain",
+      "rep": 1,
+      "insiders": [
+        23,
+        24,
+        25
+      ],
+      "stocks": [
+        26
+      ],
+      "weeks": [
+        60
+      ],
+      "volume_multiplier": 1.8,
+      "tipper_company": 26
+    },
+    {
+      "cluster_id": 9,
+      "pattern": "cross_company_coordination",
+      "rep": 1,
+      "insiders": [
+        38,
+        39,
+        40
+      ],
+      "stocks": [
+        27,
+        28
+      ],
+      "weeks": [
+        70,
+        71,
+        72
+      ]
+    },
+    {
+      "cluster_id": 10,
+      "pattern": "volume_spike",
+      "rep": 1,
+      "insiders": [
+        53,
+        54,
+        55
+      ],
+      "stocks": [
+        29
+      ],
+      "weeks": [
+        78
+      ],
+      "volume_multiplier": 2.5
+    },
+    {
+      "cluster_id": 11,
+      "pattern": "temporal_burst",
+      "rep": 1,
+      "insiders": [
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "stocks": [
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "weeks": [
+        86
+      ]
+    },
+    {
+      "cluster_id": 12,
+      "pattern": "mirror_wash_trading",
+      "rep": 1,
+      "insiders": [
+        92,
+        93
+      ],
+      "stocks": [
+        30
+      ],
+      "weeks": [
+        94
+      ],
+      "buy_insider": 92,
+      "sell_insider": 93,
+      "quantity": 2766
+    },
+    {
+      "cluster_id": 13,
+      "pattern": "family_ring",
+      "rep": 2,
+      "insiders": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "stocks": [
+        50
+      ],
+      "weeks": [
+        70,
+        71,
+        72
+      ],
+      "volume_multiplier": 1.31
+    },
+    {
+      "cluster_id": 14,
+      "pattern": "tippee_chain",
+      "rep": 2,
+      "insiders": [
+        26,
+        27,
+        28
+      ],
+      "stocks": [
+        51
+      ],
+      "weeks": [
+        80
+      ],
+      "volume_multiplier": 1.8,
+      "tipper_company": 51
+    },
+    {
+      "cluster_id": 15,
+      "pattern": "cross_company_coordination",
+      "rep": 2,
+      "insiders": [
+        41,
+        42,
+        43
+      ],
+      "stocks": [
+        52,
+        53
+      ],
+      "weeks": [
+        90,
+        91,
+        92
+      ]
+    },
+    {
+      "cluster_id": 16,
+      "pattern": "volume_spike",
+      "rep": 2,
+      "insiders": [
+        56,
+        57,
+        58
+      ],
+      "stocks": [
+        54
+      ],
+      "weeks": [
+        96
+      ],
+      "volume_multiplier": 2.5
+    },
+    {
+      "cluster_id": 17,
+      "pattern": "temporal_burst",
+      "rep": 2,
+      "insiders": [
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "stocks": [
+        120,
+        121,
+        122,
+        123,
+        124
+      ],
+      "weeks": [
+        102
+      ]
+    },
+    {
+      "cluster_id": 18,
+      "pattern": "mirror_wash_trading",
+      "rep": 2,
+      "insiders": [
+        94,
+        95
+      ],
+      "stocks": [
+        55
+      ],
+      "weeks": [
+        108
+      ],
+      "buy_insider": 94,
+      "sell_insider": 95,
+      "quantity": 1544
+    },
+    {
+      "cluster_id": 19,
+      "pattern": "family_ring",
+      "rep": 3,
+      "insiders": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "stocks": [
+        75
+      ],
+      "weeks": [
+        90,
+        91,
+        92
+      ],
+      "volume_multiplier": 1.55
+    },
+    {
+      "cluster_id": 20,
+      "pattern": "tippee_chain",
+      "rep": 3,
+      "insiders": [
+        29,
+        30,
+        31
+      ],
+      "stocks": [
+        76
+      ],
+      "weeks": [
+        100
+      ],
+      "volume_multiplier": 1.8,
+      "tipper_company": 76
+    },
+    {
+      "cluster_id": 21,
+      "pattern": "cross_company_coordination",
+      "rep": 3,
+      "insiders": [
+        44,
+        45,
+        46
+      ],
+      "stocks": [
+        77,
+        78
+      ],
+      "weeks": [
+        110,
+        111,
+        112
+      ]
+    },
+    {
+      "cluster_id": 22,
+      "pattern": "volume_spike",
+      "rep": 3,
+      "insiders": [
+        59,
+        60,
+        61
+      ],
+      "stocks": [
+        79
+      ],
+      "weeks": [
+        114
+      ],
+      "volume_multiplier": 2.5
+    },
+    {
+      "cluster_id": 23,
+      "pattern": "temporal_burst",
+      "rep": 3,
+      "insiders": [
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "stocks": [
+        125,
+        126,
+        127,
+        128,
+        129
+      ],
+      "weeks": [
+        118
+      ]
+    },
+    {
+      "cluster_id": 24,
+      "pattern": "mirror_wash_trading",
+      "rep": 3,
+      "insiders": [
+        96,
+        97
+      ],
+      "stocks": [
+        80
+      ],
+      "weeks": [
+        122
+      ],
+      "buy_insider": 96,
+      "sell_insider": 97,
+      "quantity": 1435
+    },
+    {
+      "cluster_id": 25,
+      "pattern": "family_ring",
+      "rep": 4,
+      "insiders": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "stocks": [
+        100
+      ],
+      "weeks": [
+        110,
+        111,
+        112
+      ],
+      "volume_multiplier": 1.48
+    },
+    {
+      "cluster_id": 26,
+      "pattern": "tippee_chain",
+      "rep": 4,
+      "insiders": [
+        32,
+        33,
+        34
+      ],
+      "stocks": [
+        101
+      ],
+      "weeks": [
+        120
+      ],
+      "volume_multiplier": 1.8,
+      "tipper_company": 101
+    },
+    {
+      "cluster_id": 27,
+      "pattern": "cross_company_coordination",
+      "rep": 4,
+      "insiders": [
+        47,
+        48,
+        49
+      ],
+      "stocks": [
+        102,
+        103
+      ],
+      "weeks": [
+        130,
+        131,
+        132
+      ]
+    },
+    {
+      "cluster_id": 28,
+      "pattern": "volume_spike",
+      "rep": 4,
+      "insiders": [
+        62,
+        63,
+        64
+      ],
+      "stocks": [
+        104
+      ],
+      "weeks": [
+        132
+      ],
+      "volume_multiplier": 2.5
+    },
+    {
+      "cluster_id": 29,
+      "pattern": "temporal_burst",
+      "rep": 4,
+      "insiders": [
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      "stocks": [
+        130,
+        131,
+        132,
+        133,
+        134
+      ],
+      "weeks": [
+        134
+      ]
+    },
+    {
+      "cluster_id": 30,
+      "pattern": "mirror_wash_trading",
+      "rep": 4,
+      "insiders": [
+        98,
+        99
+      ],
+      "stocks": [
+        105
+      ],
+      "weeks": [
+        136
+      ],
+      "buy_insider": 98,
+      "sell_insider": 99,
+      "quantity": 1214
+    }
+  ]
+}

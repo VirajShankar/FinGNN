@@ -1,0 +1,80 @@
+\begin{table*}[!t]
+\centering
+\caption{Real-Data Evaluation Results.
+  The GNN is trained on NSE insider disclosures (Apr 2024 -- Apr 2026, $n=5751$ insiders)
+  with IsolationForest pseudo-labels (5\% contamination).
+  CAR = Cumulative Abnormal Return (market-adjusted, Nifty 50 benchmark).
+  $^{**}p<0.01$, $^{*}p<0.05$ (Mann-Whitney U, one-sided).}
+\label{tab:real_results}
+\begin{subtable}{\columnwidth}
+\centering
+\caption{GNN Training Performance (best validation epoch)}
+\begin{tabular}{lll}
+\toprule
+\textbf{AUROC} & \textbf{AUPRC} & \textbf{F1} \\
+\midrule
+0.9901 & 0.8373 & 0.7073 \\
+\bottomrule
+\end{tabular}
+\end{subtable}
+
+\vspace{4pt}
+
+\begin{subtable}{\columnwidth}
+\centering
+\caption{SEBI Enforcement Alignment}
+\begin{tabular}{ll}
+\toprule
+\textbf{Metric} & \textbf{Value} \\
+\midrule
+Match rate (fuzzy $\geq 0.72$) & 52.9\% \\
+Flagged among matched           & 0.0\% \\
+Mean GNN rank of matched        & 3382.0 \\
+Precision@50                    & 0.0\% \\
+Precision@100                   & 0.0\% \\
+\bottomrule
+\end{tabular}
+\end{subtable}
+
+\vspace{4pt}
+
+\begin{subtable}{\linewidth}
+\centering
+\caption{CAR Analysis: GNN-Flagged vs Unflagged Insiders}
+\begin{tabular}{llrrrr}
+\toprule
+\textbf{Top-K} & \textbf{Window} &
+\textbf{Mean|CAR| (F)} & \textbf{Mean|CAR| (U)} &
+\textbf{Diff} & \textbf{MW $p$} \\
+\midrule
+    Top-50 & +5d & 0.0261 & 0.0250 & +0.0010 & 0.0745 \\
+    Top-50 & +10d & 0.0365 & 0.0349 & +0.0016 & 0.0966 \\
+    Top-50 & +20d & 0.0490 & 0.0465 & +0.0025 & 0.0806 \\
+    Top-100 & +5d & 0.0255 & 0.0251 & +0.0004 & 0.3665 \\
+    Top-100 & +10d & 0.0350 & 0.0353 & -0.0003 & 0.6249 \\
+    Top-100 & +20d & 0.0470 & 0.0470 & -0.0000 & 0.4726 \\
+    Top-200 & +5d & 0.0250 & 0.0253 & -0.0003 & 0.4753 \\
+    Top-200 & +10d & 0.0345 & 0.0357 & -0.0012 & 0.7681 \\
+    Top-200 & +20d & 0.0484 & 0.0458 & +0.0026 & 0.1880 \\
+\bottomrule
+\end{tabular}
+\end{subtable}
+
+\vspace{4pt}
+
+\begin{subtable}{\columnwidth}
+\centering
+\caption{Category Distribution of Top-200 GNN-Flagged Insiders}
+\begin{tabular}{lrr}
+\toprule
+\textbf{Category} & \textbf{Count} & \textbf{Fraction} \\
+\midrule
+    individual_anomaly & 140 & 70.0\% \\
+    institutional & 26 & 13.0\% \\
+    promoter_group & 18 & 9.0\% \\
+    family_cluster & 15 & 7.5\% \\
+    cross_company & 1 & 0.5\% \\
+\bottomrule
+\end{tabular}
+\end{subtable}
+\end{table*}

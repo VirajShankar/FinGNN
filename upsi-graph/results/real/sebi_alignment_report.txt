@@ -1,0 +1,155 @@
+========================================================================
+SEBI ENFORCEMENT ALIGNMENT REPORT
+========================================================================
+
+GNN scores file  : C:\Users\viraj\Documents\FinGNN\upsi-graph\results\real\gnn_scores_real.csv
+Fuzzy threshold  : 0.72
+
+── SUMMARY ──────────────────────────────────────────────────────────
+  Total SEBI cases in reference list  : 17
+  Matched in GNN-scored insiders       : 9 (52.9%)
+  Flagged by GNN among matched          : 0 (0.0%)
+  Mean GNN rank of matched cases        : 3382.0
+  Mean anomaly score of matched cases   : 0.0007
+
+  Precision@ 50 (fraction of matched in top-50): 0.0%
+  Precision@100 (fraction of matched in top-100): 0.0%
+  Precision@200 (fraction of matched in top-200): 0.0%
+
+── CASE-LEVEL RESULTS ───────────────────────────────────────────────
+
+  SEBI-2023-TATACONS
+    SEBI name   : N Chandrasekaran
+    Matched name: CHANDRASEKARAN V (sim=0.88)
+    Company     : Tata Consultancy Services (TCS)
+    Violation   : trading_window_violation  |  Penalty: ₹1.5Cr
+    GNN result  : [rank= 995, score=0.0009, flagged=N]
+    Notes       : TCS KMP insider trading probe; 2023 SEBI examination
+
+  SEBI-2019-INFOSYS
+    SEBI name   : Pranshu Bhutra
+    Matched name: Priyanshu Bhatt (sim=0.76)
+    Company     : Infosys (INFY)
+    Violation   : trading_on_UPSI  |  Penalty: ₹3.06Cr
+    GNN result  : [rank=1350, score=0.0009, flagged=N]
+    Notes       : Senior manager traded Infosys options ahead of Q1 FY2017 earnings
+
+  SEBI-2024-PAYTM
+    SEBI name   : Vijay Shekhar Sharma
+    Matched name: Vishal Sharma (sim=0.73)
+    Company     : One 97 Communications (Paytm) (PAYTM)
+    Violation   : non_disclosure  |  Penalty: ₹3.0Cr
+    GNN result  : [rank=1977, score=0.0008, flagged=N]
+    Notes       : Non-disclosure of shareholding changes during RBI action period
+
+  SEBI-2023-INFOEDGE
+    SEBI name   : Sanjeev Bikhchandani
+    Matched name: Sanjeev Bikhchandani (sim=1.00)
+    Company     : Info Edge (India) (NAUKRI)
+    Violation   : non_disclosure  |  Penalty: ₹2.0Cr
+    GNN result  : [rank=2941, score=0.0006, flagged=N]
+    Notes       : Late disclosure of promoter transactions; 2023 SEBI show-cause
+
+  SEBI-2017-NDTV-2
+    SEBI name   : Radhika Roy
+    Matched name: Radhika Poddar (sim=0.72)
+    Company     : NDTV (NDTV)
+    Violation   : trading_on_UPSI  |  Penalty: ₹20.0Cr
+    GNN result  : [rank=3976, score=0.0006, flagged=N]
+    Notes       : Co-promoter; jointly charged with Prannoy Roy
+
+  SEBI-2021-RELIANCE
+    SEBI name   : Mukesh Ambani
+    Matched name: Mukesh Bhandari (sim=0.79)
+    Company     : Reliance Industries (RELIANCE)
+    Violation   : non_disclosure  |  Penalty: ₹15.0Cr
+    GNN result  : [rank=4528, score=0.0006, flagged=N]
+    Notes       : RIL agreed to settle non-disclosure of trades; consent order
+
+  SEBI-2024-IREDA
+    SEBI name   : Pradip Kumar Das
+    Matched name: Pradeep Kumar Jain (sim=0.76)
+    Company     : Indian Renewable Energy Development Agency (IREDA)
+    Violation   : trading_on_UPSI  |  Penalty: ₹0.5Cr
+    GNN result  : [rank=4828, score=0.0006, flagged=N]
+    Notes       : IREDA CMD insider trading before IPO listing; 2024 SEBI order
+
+  SEBI-2024-ADANI
+    SEBI name   : Gautam Adani
+    Matched name: GAUTAM SARAOGI (sim=0.77)
+    Company     : Adani Enterprises (ADANIENT)
+    Violation   : trading_on_UPSI  |  Penalty: ₹0.0Cr
+    GNN result  : [rank=4891, score=0.0006, flagged=N]
+    Notes       : SEBI investigation; Supreme Court-appointed committee found no conclusive evidence (Jan 2024)
+
+  SEBI-2018-APTECH
+    SEBI name   : Rakesh Jhunjhunwala
+    Matched name: AJIT JHUNJHUNWALA (sim=0.78)
+    Company     : Aptech (APTECH)
+    Violation   : trading_on_UPSI  |  Penalty: ₹18.5Cr
+    GNN result  : [rank=4952, score=0.0006, flagged=N]
+    Notes       : RJ received UPSI from Aptech MD before acquiring stake
+
+  SEBI-2008-SATYAM
+    SEBI name   : B. Ramalinga Raju
+    Matched name: — (best_sim=0.65)
+    Company     : Satyam Computer Services (SATYAMCOMP)
+    Violation   : fraudulent_disclosure  |  Penalty: ₹1781.0Cr
+    GNN result  : [NOT IN SCORED SET]
+    Notes       : Satyam accounting fraud; Raju admitted inflating cash balances
+
+  SEBI-2017-NDTV
+    SEBI name   : Prannoy Roy
+    Matched name: — (best_sim=0.70)
+    Company     : NDTV (NDTV)
+    Violation   : trading_on_UPSI  |  Penalty: ₹20.0Cr
+    GNN result  : [NOT IN SCORED SET]
+    Notes       : Prannoy Roy & Radhika Roy traded before NDTV's loan default UPSI was public
+
+  SEBI-2020-WIPRO
+    SEBI name   : Asel Gezahegne
+    Matched name: — (best_sim=0.57)
+    Company     : Wipro (WIPRO)
+    Violation   : trading_on_UPSI  |  Penalty: ₹0.17Cr
+    GNN result  : [NOT IN SCORED SET]
+    Notes       : Wipro employee sold shares during trading window closure
+
+  SEBI-2020-WIPRO-2
+    SEBI name   : Cynthia Dmello
+    Matched name: — (best_sim=0.57)
+    Company     : Wipro (WIPRO)
+    Violation   : trading_on_UPSI  |  Penalty: ₹0.17Cr
+    GNN result  : [NOT IN SCORED SET]
+    Notes       : Wipro employee — connected to Asel Gezahegne case
+
+  SEBI-2015-HUL
+    SEBI name   : Hindustan Unilever Ltd
+    Matched name: — (best_sim=0.60)
+    Company     : Hindustan Unilever (HINDUNILVR)
+    Violation   : trading_on_UPSI  |  Penalty: ₹4.5Cr
+    GNN result  : [NOT IN SCORED SET]
+    Notes       : HUL traded in own shares using UPSI of Unilever's acquisition plan
+
+  SEBI-2022-ZOMATO
+    SEBI name   : Deepinder Goyal
+    Matched name: — (best_sim=0.67)
+    Company     : Zomato (ZOMATO)
+    Violation   : trading_window_violation  |  Penalty: ₹1.0Cr
+    GNN result  : [NOT IN SCORED SET]
+    Notes       : SEBI probe into Zomato promoter trades during UPSI period; 2022 settlement
+
+  SEBI-2022-DMART
+    SEBI name   : Radhakishan Damani
+    Matched name: — (best_sim=0.67)
+    Company     : Avenue Supermarts (DMart) (DMART)
+    Violation   : trading_on_UPSI  |  Penalty: ₹5.0Cr
+    GNN result  : [NOT IN SCORED SET]
+    Notes       : Promoter family pledged/traded shares; SEBI consent order 2022
+
+  SEBI-2025-BIOCON
+    SEBI name   : Kiran Mazumdar Shaw
+    Matched name: — (best_sim=0.65)
+    Company     : Biocon (BIOCON)
+    Violation   : trading_window_violation  |  Penalty: ₹1.0Cr
+    GNN result  : [NOT IN SCORED SET]
+    Notes       : Promoter sale during window restriction period; 2025 SEBI notice

@@ -1,0 +1,50 @@
+symbol,long_name,sector,industry,market_cap,exchange
+RELIANCE,Reliance Industries Limited,Energy,Oil & Gas Refining & Marketing,18271543754752,NSI
+TCS,Tata Consultancy Services Limited,Technology,Information Technology Services,9133137854464,NSI
+HDFCBANK,HDFC Bank Limited,Financial Services,Banks - Regional,12473158598656,NSI
+INFY,Infosys Limited,Technology,Information Technology Services,5230280835072,NSI
+ICICIBANK,ICICI Bank Limited,Financial Services,Banks - Regional,9466388938752,NSI
+HINDUNILVR,Hindustan Unilever Limited,Consumer Defensive,Household & Personal Products,5064809775104,NSI
+ITC,ITC Limited,Consumer Defensive,Tobacco,3812090707968,NSI
+SBIN,State Bank of India,Financial Services,Banks - Regional,9846299557888,NSI
+BHARTIARTL,Bharti Airtel Limited,Communication Services,Telecom Services,11391052283904,NSI
+KOTAKBANK,Kotak Mahindra Bank Limited,Financial Services,Banks - Regional,3725084065792,NSI
+LT,Larsen & Toubro Limited,Industrials,Engineering & Construction,5447365427200,NSI
+AXISBANK,Axis Bank Limited,Financial Services,Banks - Regional,4200737013760,NSI
+ASIANPAINT,Asian Paints Limited,Basic Materials,Specialty Chemicals,2262953623552,NSI
+MARUTI,Maruti Suzuki India Limited,Consumer Cyclical,Auto Manufacturers,4310144647168,NSI
+BAJFINANCE,Bajaj Finance Limited,Financial Services,Credit Services,5747322126336,NSI
+HCLTECH,HCL Technologies Limited,Technology,Information Technology Services,3926442639360,NSI
+WIPRO,Wipro Limited,Technology,Information Technology Services,2146531934208,NSI
+ULTRACEMCO,UltraTech Cement Limited,Basic Materials,Building Materials,3409181147136,NSI
+TITAN,Titan Company Limited,Consumer Cyclical,Luxury Goods,3996138864640,NSI
+ONGC,Oil and Natural Gas Corporation Limited,Energy,Oil & Gas Integrated,3604250099712,NSI
+NTPC,NTPC Limited,Utilities,Utilities - Regulated Electric,3686187663360,NSI
+POWERGRID,Power Grid Corporation of India Limited,Utilities,Utilities - Regulated Electric,2815757910016,NSI
+TATASTEEL,Tata Steel Limited,Basic Materials,Steel,2576808411136,NSI
+SUNPHARMA,Sun Pharmaceutical Industries Limited,Healthcare,Drug Manufacturers - Specialty & Generic,3970659516416,NSI
+NESTLEIND,Nestlé India Limited,Consumer Defensive,Packaged Foods,2409043329024,NSI
+M&M,Mahindra & Mahindra Limited,Consumer Cyclical,Auto Manufacturers,3913301360640,NSI
+JSWSTEEL,JSW Steel Limited,Basic Materials,Steel,2967588569088,NSI
+BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,Financial Conglomerates,2890191863808,NSI
+ADANIENT,Adani Enterprises Limited,Energy,Thermal Coal,2842082410496,NSI
+ADANIPORTS,Adani Ports and Special Economic Zone Limited,Industrials,Marine Shipping,3399030931456,NSI
+GRASIM,Grasim Industries Limited,Basic Materials,Building Materials,1859956768768,NSI
+TECHM,Tech Mahindra Limited,Technology,Information Technology Services,1276114632704,NSI
+INDUSINDBK,IndusInd Bank Limited,Financial Services,Banks - Regional,647359299584,NSI
+CIPLA,Cipla Limited,Healthcare,Drug Manufacturers - Specialty & Generic,993168785408,NSI
+COALINDIA,Coal India Limited,Energy,Thermal Coal,2675240337408,NSI
+EICHERMOT,Eicher Motors Limited,Consumer Cyclical,Auto Manufacturers,2036508655616,NSI
+DIVISLAB,Divi's Laboratories Limited,Healthcare,Drug Manufacturers - Specialty & Generic,1623738548224,NSI
+DRREDDY,Dr. Reddy's Laboratories Limited,Healthcare,Drug Manufacturers - Specialty & Generic,1025923284992,NSI
+BPCL,Bharat Petroleum Corporation Limited,Energy,Oil & Gas Refining & Marketing,1298731761664,NSI
+HINDALCO,Hindalco Industries Limited,Basic Materials,Aluminum,2218211934208,NSI
+APOLLOHOSP,Apollo Hospitals Enterprise Limited,Healthcare,Medical Care Facilities,1080038457344,NSI
+BRITANNIA,Britannia Industries Limited,Consumer Defensive,Packaged Foods,1338625490944,NSI
+HEROMOTOCO,Hero MotoCorp Limited,Consumer Cyclical,Auto Manufacturers,1093790728192,NSI
+SBILIFE,SBI Life Insurance Company Limited,Financial Services,Insurance - Life,1929146662912,NSI
+HDFCLIFE,HDFC Life Insurance Company Limited,Financial Services,Insurance - Life,1303320592384,NSI
+BAJAJ-AUTO,Bajaj Auto Limited,Consumer Cyclical,Auto Manufacturers,2740444725248,NSI
+UPL,UPL Limited,Basic Materials,Agricultural Inputs,545081458688,NSI
+TATACONSUM,Tata Consumer Products Limited,Consumer Defensive,Packaged Foods,1082433470464,NSI
+LTIM,LTIMindtree Ltd,Technology,Information Technology Services,1335159685120,NSI
